@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/015/546/066/non_2x/form-icon-free-vector.jpg">
+</head>
+<body>
+   <h1>COURSE REGISTRATION FORM</h1> 
+
+ <form action="">
+
+  <fieldset>
+    <legend>Personal details :-</legend>
+
+      <table>
+        <tr><td><label for="name">First Name</label></td>
+       <td> <input type="text"  required placeholder="EX : AFROZ " minlength="6" ></td></tr>
+
+       <tr>
+        <td><label for="Sname">Surname</label></td>
+        <td><input type="text" placeholder="EX : BIRADAR" required></td>
+       </tr>
+
+       <tr>
+        <td><label for="mob">Mobile Number</label></td>
+        <td><input type="tel" required placeholder="EX : 987-897-0987"></td>
+       </tr>
+
+       <tr>
+        <td><label for="email">Email</label></td>
+        <td><input type="email" required placeholder="EX : afrozbiradar@gmail.com"></td>
+       </tr>
+
+       <tr>
+        <td><label for="pass">Password</label></td>
+        <td><input type="password" placeholder="min 5 characters"></td>
+       </tr>
+
+       <tr>
+        <td><label for="ConPass">Confirm Password</label></td>
+        <td><input type="password" placeholder="min 5 characters"></td>
+       </tr>
+
+       <tr>
+        <td><label for="Dob">DOB</label></td>
+        <td><input type="date"></td>
+       </tr>
+
+       <tr>
+        <td><label for="gender">Gender</label></td>
+        <td><input type="radio" name="Gender" value="Male"><label for=""gender>Male</label>
+            <input type="radio" name="Gender" value="Female"><label>Female</label>
+            <input type="radio" name="Gender" value="Custom"><label>Custom</label>
+        </td>
+       </tr>
+
+       <tr>
+        <td><label for="country">Select Country</label></td>
+            <td>
+            <select name="country" id="country" >
+                <option value="SEL">---SELECT COUNTRY---</option>
+                <option value="INDIA">INDIA</option>
+                <option value="USA">USA</option>
+                <option value="UAE">UAE</option>
+                <option value="CHINA">CHINA</option>
+                <option value="KOREA">KOREA</option>
+            </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="pic">Upload Picture</label></td>
+            <td><input type="file" multiple ></td>
+        </tr>
+        <tr>
+            <td><input type="reset"></td>
+        </tr>
+
+    </table>
+  </fieldset>
+
+  <fieldset>
+    <legend>Course Details :-</legend>
+
+    <table>
+        <tr>
+            <td><label for="course">SELECT COURSE</label></td>
+            </tr>
+            <tr>
+                <td>
+            <select name="" id="">
+                <option value="sel">--SELECT--</option>
+                <option value="Python">PYTHON FULL STACK</option>
+                <option value="java">JAVA FULL STACK</option>
+                <option value="SQL">MySQL</option>
+                <option value=""></option>
+            </select>
+            </td>
+
+        </tr>
+
+        <tr>
+            <td><label for="mode">DELIVERY MODE</label>
+                
+            <input type="checkbox" name="mode" value="ONLINE"><label for="online">ONLINE</label>
+            <input type="checkbox" name="mode" value="OFFLINE" ><label for="offline">OFFLINE</label>
+            
+            </td>
+        </tr>
+
+        <tr>
+            <td>COMMENTS</td>
+
+        </tr>
+        <tr>
+            <td><textarea name="area" id="area" rows="3" cols="30"></textarea></td>
+        </tr>
+
+        <tr>
+            <td><input type="submit" name="button" id="submit"></td>
+        </tr>
+    </table>
+  </fieldset>
+ </form>
+
+<hr>
+ 
+ <h3>LOGIN FORM</h3>
+ <form action="">
+    <table>
+          <tr>
+        <td><label for="name">Name</label></td>
+    </tr>
+    <tr>
+        <td><input type="text" ></td>
+    </tr>
+
+    <tr>
+        <td><label for="email">Email</label></td>
+    </tr>
+    <tr>
+        <td><input type="email"></td>
+    </tr>
+    <tr>
+        <td><label for="pass">Password</label></td>
+    </tr>
+    <tr>
+        <td><input type="password"></td>
+    </tr>
+    <tr><td><button type="submit">SUBMIT</button></td></tr>
+    
+    </table>
+  
+    
+ </form>
+
+ 
+</body>
+</html>
